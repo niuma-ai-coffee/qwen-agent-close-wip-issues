@@ -1,0 +1,24 @@
+{
+  "repository_name": "QwenLM/Qwen-Agent",
+  "closed_wip_issue_count": 2,
+  "analysis_date": "2026-03-26",
+  "issues": [
+    {
+      "issue_number": 216,
+      "title": "开源的qwen模型是否支持function call",
+      "state": "closed",
+      "state_reason": "completed",
+      "closed_at": "2024-06-29T14:31:00Z",
+      "comments": 9
+    },
+    {
+      "issue_number": 102,
+      "title": "qwen-agent支持连接数据库，对表格进行数据分析么？",
+      "state": "closed",
+      "state_reason": "completed",
+      "closed_at": "2024-04-08T06:54:22Z",
+      "comments": 10
+    }
+  ],
+  "summary": "Analysis of closed Work in Progress issues from Qwen-Agent repository showcasing community collaboration and feature development journey."
+}
